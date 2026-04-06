@@ -1,0 +1,260 @@
+<mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="1">
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- FUNDO / TÍTULO -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <mxCell id="bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF4FB;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="0" y="0" width="1169" height="827" as="geometry"/>
+    </mxCell>
+
+    <!-- Cabeçalho -->
+    <mxCell id="header-bar" value="" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="0" y="0" width="1169" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="header-accent" value="" style="rounded=0;fillColor=#FF9900;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="0" y="0" width="8" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="header-title" value="&lt;b&gt;ANEXO 1 — DIAGRAMA DE ARQUITETURA AWS&lt;/b&gt;" style="text;html=1;fontSize=16;fontColor=#FFFFFF;fontFamily=Arial;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="24" y="0" width="700" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="header-sub" value="Abstergo Industries  |  Vinicius P S Jardim  |  05/04/2026" style="text;html=1;fontSize=10;fontColor=#BDD7EE;fontFamily=Arial;align=right;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="600" y="0" width="549" height="60" as="geometry"/>
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- REGIÃO AWS -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <mxCell id="region" value="&lt;b&gt;AWS Region — sa-east-1 (São Paulo)&lt;/b&gt;" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_region;strokeColor=#FF9900;fillColor=#FFF8EE;verticalAlign=top;align=left;spacingTop=5;spacingLeft=10;fontSize=11;fontStyle=1;fontColor=#C77A00;dashed=1;dashPattern=8 4;" vertex="1" parent="1">
+      <mxGeometry x="30" y="80" width="1109" height="700" as="geometry"/>
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- USUÁRIOS / INTERNET -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <mxCell id="users" value="&lt;b&gt;Usuários&lt;/b&gt;&lt;br/&gt;Internet" style="shape=mxgraph.aws4.traditional_server;fillColor=#1F4E79;strokeColor=#1F4E79;fontColor=#FFFFFF;fontFamily=Arial;fontSize=11;fontStyle=1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;" vertex="1" parent="1">
+      <mxGeometry x="524" y="110" width="60" height="70" as="geometry"/>
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- API GATEWAY -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <mxCell id="apigateway" value="&lt;b&gt;Amazon API Gateway&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:10px&apos;&gt;Entrada HTTPS / REST&lt;/font&gt;" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.api_gateway;fillColor=#8E44AD;strokeColor=#6C3483;fontColor=#1F4E79;fontFamily=Arial;fontSize=11;fontStyle=1;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;" vertex="1" parent="1">
+      <mxGeometry x="514" y="225" width="60" height="60" as="geometry"/>
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- VPC -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <mxCell id="vpc" value="&lt;b&gt;VPC — Virtual Private Cloud&lt;/b&gt;" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc;strokeColor=#1D8348;fillColor=#D5F5E3;verticalAlign=top;align=left;spacingTop=5;spacingLeft=10;fontSize=11;fontStyle=1;fontColor=#1D8348;dashed=1;dashPattern=5 3;" vertex="1" parent="1">
+      <mxGeometry x="60" y="340" width="1049" height="360" as="geometry"/>
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- AWS LAMBDA -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <mxCell id="lambda-box" value="" style="rounded=1;arcSize=8;fillColor=#FFF3E0;strokeColor=#FF9900;strokeWidth=2;" vertex="1" parent="1">
+      <mxGeometry x="454" y="390" width="200" height="120" as="geometry"/>
+    </mxCell>
+    <mxCell id="lambda-icon" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;fillColor=#FF9900;strokeColor=#C77A00;html=1;" vertex="1" parent="1">
+      <mxGeometry x="464" y="400" width="44" height="44" as="geometry"/>
+    </mxCell>
+    <mxCell id="lambda-label" value="&lt;b&gt;AWS Lambda&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:10px;color:#666&apos;&gt;Serverless / Event-driven&lt;br/&gt;Cobrança por ms de execução&lt;/font&gt;" style="text;html=1;fontSize=11;fontFamily=Arial;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="516" y="400" width="130" height="70" as="geometry"/>
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- AMAZON EC2 -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <mxCell id="ec2-box" value="" style="rounded=1;arcSize=8;fillColor=#DBEAFE;strokeColor=#2E75B6;strokeWidth=2;" vertex="1" parent="1">
+      <mxGeometry x="80" y="390" width="330" height="200" as="geometry"/>
+    </mxCell>
+    <mxCell id="ec2-icon" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;fillColor=#2E75B6;strokeColor=#1F5A96;html=1;" vertex="1" parent="1">
+      <mxGeometry x="90" y="398" width="44" height="44" as="geometry"/>
+    </mxCell>
+    <mxCell id="ec2-label" value="&lt;b&gt;Amazon EC2&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:10px;color:#555&apos;&gt;Auto Scaling Group&lt;/font&gt;" style="text;html=1;fontSize=11;fontFamily=Arial;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="142" y="398" width="200" height="44" as="geometry"/>
+    </mxCell>
+    <!-- EC2: instância On-Demand -->
+    <mxCell id="ec2-ondemand" value="&lt;b&gt;On-Demand&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:9px&apos;&gt;Cargas críticas&lt;/font&gt;" style="rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#2E75B6;strokeWidth=1.5;fontSize=10;fontFamily=Arial;fontColor=#1F4E79;html=1;align=center;" vertex="1" parent="1">
+      <mxGeometry x="90" y="455" width="95" height="50" as="geometry"/>
+    </mxCell>
+    <!-- EC2: instância Spot -->
+    <mxCell id="ec2-spot" value="&lt;b&gt;Spot&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:9px&apos;&gt;Até 90% desc.&lt;/font&gt;" style="rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#1D8348;strokeWidth=1.5;fontSize=10;fontFamily=Arial;fontColor=#1D8348;html=1;align=center;" vertex="1" parent="1">
+      <mxGeometry x="200" y="455" width="95" height="50" as="geometry"/>
+    </mxCell>
+    <!-- EC2: Reserved -->
+    <mxCell id="ec2-reserved" value="&lt;b&gt;Reserved&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:9px&apos;&gt;Até 72% desc.&lt;/font&gt;" style="rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#8E44AD;strokeWidth=1.5;fontSize=10;fontFamily=Arial;fontColor=#8E44AD;html=1;align=center;" vertex="1" parent="1">
+      <mxGeometry x="310" y="455" width="95" height="50" as="geometry"/>
+    </mxCell>
+    <!-- EC2: Auto Scaling label -->
+    <mxCell id="ec2-as-label" value="⟳  Auto Scaling — ajuste dinâmico de capacidade" style="text;html=1;fontSize=9;fontFamily=Arial;fontColor=#2E75B6;fontStyle=2;align=center;" vertex="1" parent="1">
+      <mxGeometry x="80" y="515" width="330" height="20" as="geometry"/>
+    </mxCell>
+    <!-- EC2: Lifecycle label -->
+    <mxCell id="ec2-lc-label" value="Lifecycle Hook  |  Health Check  |  Launch Template" style="text;html=1;fontSize=8;fontFamily=Arial;fontColor=#888;align=center;" vertex="1" parent="1">
+      <mxGeometry x="80" y="538" width="330" height="16" as="geometry"/>
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- AMAZON S3 -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <mxCell id="s3-box" value="" style="rounded=1;arcSize=8;fillColor=#FFF3E0;strokeColor=#FF9900;strokeWidth=2;" vertex="1" parent="1">
+      <mxGeometry x="700" y="390" width="370" height="200" as="geometry"/>
+    </mxCell>
+    <mxCell id="s3-icon" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;fillColor=#FF9900;strokeColor=#C77A00;html=1;" vertex="1" parent="1">
+      <mxGeometry x="710" y="398" width="44" height="44" as="geometry"/>
+    </mxCell>
+    <mxCell id="s3-label" value="&lt;b&gt;Amazon S3&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:10px;color:#555&apos;&gt;Armazenamento de Objetos&lt;/font&gt;" style="text;html=1;fontSize=11;fontFamily=Arial;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="762" y="398" width="290" height="44" as="geometry"/>
+    </mxCell>
+    <!-- S3: Standard -->
+    <mxCell id="s3-standard" value="&lt;b&gt;S3 Standard&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:9px&apos;&gt;Dados frequentes&lt;/font&gt;" style="rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#FF9900;strokeWidth=1.5;fontSize=10;fontFamily=Arial;fontColor=#C77A00;html=1;align=center;" vertex="1" parent="1">
+      <mxGeometry x="710" y="455" width="105" height="50" as="geometry"/>
+    </mxCell>
+    <!-- S3: Glacier -->
+    <mxCell id="s3-glacier" value="&lt;b&gt;S3 Glacier&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:9px&apos;&gt;Arquivo de longo prazo&lt;/font&gt;" style="rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#2E75B6;strokeWidth=1.5;fontSize=10;fontFamily=Arial;fontColor=#2E75B6;html=1;align=center;" vertex="1" parent="1">
+      <mxGeometry x="830" y="455" width="105" height="50" as="geometry"/>
+    </mxCell>
+    <!-- S3: Deep Archive -->
+    <mxCell id="s3-deep" value="&lt;b&gt;Deep Archive&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:9px&apos;&gt;Economia de até 90%&lt;/font&gt;" style="rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;fontSize=10;fontFamily=Arial;fontColor=#1F4E79;html=1;align=center;" vertex="1" parent="1">
+      <mxGeometry x="950" y="455" width="110" height="50" as="geometry"/>
+    </mxCell>
+    <!-- S3: Lifecycle label -->
+    <mxCell id="s3-lc-label" value="⟳  Lifecycle Policy — migração automática entre classes" style="text;html=1;fontSize=9;fontFamily=Arial;fontColor=#FF9900;fontStyle=2;align=center;" vertex="1" parent="1">
+      <mxGeometry x="700" y="515" width="370" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="s3-rep-label" value="Replicação entre regiões  |  Versionamento  |  Criptografia SSE-S3" style="text;html=1;fontSize=8;fontFamily=Arial;fontColor=#888;align=center;" vertex="1" parent="1">
+      <mxGeometry x="700" y="538" width="370" height="16" as="geometry"/>
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- EVENTBRIDGE -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <mxCell id="eventbridge-box" value="" style="rounded=1;arcSize=12;fillColor=#F5EEF8;strokeColor=#8E44AD;strokeWidth=2;" vertex="1" parent="1">
+      <mxGeometry x="454" y="570" width="200" height="100" as="geometry"/>
+    </mxCell>
+    <mxCell id="eventbridge-icon" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.eventbridge;fillColor=#8E44AD;strokeColor=#6C3483;html=1;" vertex="1" parent="1">
+      <mxGeometry x="464" y="580" width="40" height="40" as="geometry"/>
+    </mxCell>
+    <mxCell id="eventbridge-label" value="&lt;b&gt;Amazon EventBridge&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:10px;color:#666&apos;&gt;Scheduler / Event Rules&lt;br/&gt;Orquestração de fluxos&lt;/font&gt;" style="text;html=1;fontSize=11;fontFamily=Arial;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="512" y="578" width="136" height="64" as="geometry"/>
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- CLOUDWATCH -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <mxCell id="cw-box" value="" style="rounded=1;arcSize=12;fillColor=#D5F5E3;strokeColor=#1D8348;strokeWidth=2;" vertex="1" parent="1">
+      <mxGeometry x="80" y="620" width="220" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="cw-icon" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudwatch;fillColor=#1D8348;strokeColor=#145A32;html=1;" vertex="1" parent="1">
+      <mxGeometry x="88" y="628" width="36" height="36" as="geometry"/>
+    </mxCell>
+    <mxCell id="cw-label" value="&lt;b&gt;CloudWatch&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:9px;color:#555&apos;&gt;Monitoramento &amp;amp; Alertas&lt;/font&gt;" style="text;html=1;fontSize=11;fontFamily=Arial;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="132" y="628" width="162" height="36" as="geometry"/>
+    </mxCell>
+
+    <!-- COST EXPLORER -->
+    <mxCell id="ce-box" value="" style="rounded=1;arcSize=12;fillColor=#FADBD8;strokeColor=#C0392B;strokeWidth=2;" vertex="1" parent="1">
+      <mxGeometry x="850" y="620" width="220" height="60" as="geometry"/>
+    </mxCell>
+    <mxCell id="ce-icon" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cost_explorer;fillColor=#C0392B;strokeColor=#922B21;html=1;" vertex="1" parent="1">
+      <mxGeometry x="858" y="628" width="36" height="36" as="geometry"/>
+    </mxCell>
+    <mxCell id="ce-label" value="&lt;b&gt;Cost Explorer&lt;/b&gt;&lt;br/&gt;&lt;font style=&apos;font-size:9px;color:#555&apos;&gt;Gestão de Custos&lt;/font&gt;" style="text;html=1;fontSize=11;fontFamily=Arial;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="902" y="628" width="162" height="36" as="geometry"/>
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- SETAS / CONEXÕES -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+
+    <!-- Usuários → API Gateway -->
+    <mxCell id="arr-user-api" value="HTTPS" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#8E44AD;strokeWidth=2;fontColor=#8E44AD;fontStyle=1;fontSize=10;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" source="users" target="apigateway" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+    <!-- API Gateway → Lambda -->
+    <mxCell id="arr-api-lambda" value="Trigger" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#8E44AD;strokeWidth=2;fontColor=#8E44AD;fontStyle=1;fontSize=10;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" source="apigateway" target="lambda-box" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+    <!-- Lambda → EC2 -->
+    <mxCell id="arr-lambda-ec2" value="Execução" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#2E75B6;strokeWidth=2;fontColor=#2E75B6;fontStyle=1;fontSize=10;fontFamily=Arial;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" source="lambda-box" target="ec2-box" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+    <!-- Lambda → S3 -->
+    <mxCell id="arr-lambda-s3" value="Armazenar" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#FF9900;strokeWidth=2;fontColor=#FF9900;fontStyle=1;fontSize=10;fontFamily=Arial;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" source="lambda-box" target="s3-box" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+    <!-- Lambda → EventBridge -->
+    <mxCell id="arr-lambda-eb" value="Eventos" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#8E44AD;strokeWidth=2;fontColor=#8E44AD;fontStyle=1;fontSize=10;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" source="lambda-box" target="eventbridge-box" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+    <!-- EC2 → CloudWatch -->
+    <mxCell id="arr-ec2-cw" value="Métricas" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#1D8348;strokeWidth=2;fontColor=#1D8348;fontStyle=1;fontSize=10;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" source="ec2-box" target="cw-box" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+    <!-- S3 → Cost Explorer -->
+    <mxCell id="arr-s3-ce" value="Custos" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#C0392B;strokeWidth=2;fontColor=#C0392B;fontStyle=1;fontSize=10;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" source="s3-box" target="ce-box" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+    <!-- EventBridge → EC2 (feedback loop) -->
+    <mxCell id="arr-eb-ec2" value="Schedule" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#8E44AD;strokeWidth=1.5;fontColor=#8E44AD;fontStyle=2;fontSize=9;fontFamily=Arial;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" source="eventbridge-box" target="ec2-box" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- LEGENDA -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <mxCell id="legend-box" value="" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#CCCCCC;strokeWidth=1;" vertex="1" parent="1">
+      <mxGeometry x="30" y="750" width="1109" height="54" as="geometry"/>
+    </mxCell>
+    <mxCell id="leg-title" value="&lt;b&gt;LEGENDA&lt;/b&gt;" style="text;html=1;fontSize=10;fontFamily=Arial;fontColor=#1F4E79;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="42" y="750" width="80" height="54" as="geometry"/>
+    </mxCell>
+    <!-- S3 -->
+    <mxCell id="leg-s3" value="" style="rounded=1;arcSize=8;fillColor=#FF9900;strokeColor=#C77A00;" vertex="1" parent="1">
+      <mxGeometry x="130" y="768" width="18" height="18" as="geometry"/>
+    </mxCell>
+    <mxCell id="leg-s3-t" value="Amazon S3 — Armazenamento" style="text;html=1;fontSize=9;fontFamily=Arial;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="154" y="762" width="180" height="30" as="geometry"/>
+    </mxCell>
+    <!-- EC2 -->
+    <mxCell id="leg-ec2" value="" style="rounded=1;arcSize=8;fillColor=#2E75B6;strokeColor=#1F5A96;" vertex="1" parent="1">
+      <mxGeometry x="340" y="768" width="18" height="18" as="geometry"/>
+    </mxCell>
+    <mxCell id="leg-ec2-t" value="Amazon EC2 — Computação" style="text;html=1;fontSize=9;fontFamily=Arial;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="364" y="762" width="180" height="30" as="geometry"/>
+    </mxCell>
+    <!-- Lambda -->
+    <mxCell id="leg-lam" value="" style="rounded=1;arcSize=8;fillColor=#FF9900;strokeColor=#C77A00;" vertex="1" parent="1">
+      <mxGeometry x="550" y="768" width="18" height="18" as="geometry"/>
+    </mxCell>
+    <mxCell id="leg-lam-t" value="AWS Lambda — Serverless" style="text;html=1;fontSize=9;fontFamily=Arial;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="574" y="762" width="160" height="30" as="geometry"/>
+    </mxCell>
+    <!-- API/Event -->
+    <mxCell id="leg-api" value="" style="rounded=1;arcSize=8;fillColor=#8E44AD;strokeColor=#6C3483;" vertex="1" parent="1">
+      <mxGeometry x="740" y="768" width="18" height="18" as="geometry"/>
+    </mxCell>
+    <mxCell id="leg-api-t" value="API Gateway / EventBridge" style="text;html=1;fontSize=9;fontFamily=Arial;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="764" y="762" width="170" height="30" as="geometry"/>
+    </mxCell>
+    <!-- CW/CE -->
+    <mxCell id="leg-cw" value="" style="rounded=1;arcSize=8;fillColor=#1D8348;strokeColor=#145A32;" vertex="1" parent="1">
+      <mxGeometry x="940" y="768" width="18" height="18" as="geometry"/>
+    </mxCell>
+    <mxCell id="leg-cw-t" value="CloudWatch / Cost Explorer" style="text;html=1;fontSize=9;fontFamily=Arial;align=left;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="964" y="762" width="170" height="30" as="geometry"/>
+    </mxCell>
+
+  </root>
+</mxGraphModel>
